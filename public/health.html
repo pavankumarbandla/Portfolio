@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Health Monitoring System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #e0f7fa 0%, #bbdefb 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(to right, #00bcd4, #2196f3);
+            padding: 25px;
+            text-align: center;
+            color: white;
+            border-bottom: 5px solid #0288d1;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+        
+        .info-section {
+            flex: 2;
+            min-width: 300px;
+            padding: 20px;
+        }
+        
+        .form-section {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            background: linear-gradient(to bottom, #f5f5f5, #e1f5fe);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .image-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 25px 0;
+            gap: 20px;
+        }
+        
+        .image-card {
+            flex: 1;
+            text-align: center;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border: 3px solid #e1f5fe;
+        }
+        
+        .image-card h3 {
+            color: #0288d1;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #0288d1;
+            margin: 25px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #b3e5fc;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #01579b;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #b3e5fc;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border: 1px solid #0288d1;
+            outline: none;
+            box-shadow: 0 0 5px rgba(2, 136, 209, 0.3);
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        
+        .radio-option {
+            display: flex;
+            align-items: center;
+        }
+        
+        .radio-option input {
+            width: auto;
+            margin-right: 5px;
+        }
+        
+        button {
+            background: linear-gradient(to right, #00bcd4, #2196f3);
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            width: 100%;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        button:hover {
+            background: linear-gradient(to right, #2196f3, #00bcd4);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #01579b;
+            color: white;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            .image-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IoT Health Monitoring System</h1>
+            <p class="tagline">Revolutionizing Healthcare with Smart Technology</p>
+        </header>
+        
+        <div class="content">
+            <div class="info-section">
+                <div class="image-row">
+                    <div class="image-card">
+                        <img src="https://blogs.dpuerp.in/images/blog/51/101-iot-based-health-monitoring-system.jpg" alt="IoT Health Monitoring System">
+                        <h3>Remote Health Monitoring</h3>
+                    </div>
+                    <div class="image-card">
+                        <img src="https://images.shiksha.com/mediadata/images/articles/1620693281phpMXGGEt.jpeg" alt="Wearable Health Monitoring Devices">
+                        <h3>Wearable Health Devices</h3>
+                    </div>
+                </div>
+                
+                <h2>IoT Based Health Monitoring System</h2>
+                <p>An IoT-based health monitoring system is a technology that utilizes Internet of Things (IoT) devices to remotely monitor and track an individual's health status. These systems typically consist of wearable sensors that collect vital health data such as heart rate, blood pressure, body temperature, and oxygen levels. The collected data is then transmitted to a central server or cloud platform via the internet, where it can be analyzed and accessed by healthcare professionals in real-time. This allows for continuous monitoring of patients' health, early detection of potential health issues, and timely intervention, ultimately improving patient outcomes and reducing healthcare costs.</p>
+                
+                <h2>Wearable Health Monitoring Devices</h2>
+                <p>Wearable health monitoring devices are electronic gadgets that can be worn on the body to track and monitor various health parameters. These devices are equipped with sensors that collect data such as heart rate, physical activity, sleep patterns, and other vital signs. The data is then transmitted to a smartphone or computer for analysis and interpretation. Wearable health monitoring devices are commonly used for fitness tracking, chronic disease management, and overall health monitoring. They provide users with real-time feedback on their health status, enabling them to make informed decisions about their lifestyle and healthcare. Examples of wearable health monitoring devices include smartwatches, fitness trackers, and medical-grade devices like continuous glucose monitors.</p>
+                
+                <h2>Benefits of IoT Health Monitoring</h2>
+                <p>IoT health monitoring systems offer numerous benefits including continuous health tracking, early detection of abnormalities, reduced hospital visits, personalized healthcare recommendations, and improved patient engagement. These systems empower individuals to take control of their health while providing healthcare providers with valuable data for better diagnosis and treatment planning.</p>
+            </div>
+            
+            <div class="form-section">
+                <h2>Patient Registration</h2>
+                <p style="text-align: center; margin-bottom: 25px;">Register to start monitoring your health with our IoT system</p>
+                
+                <form>
+                    <div class="form-group">
+                        <label for="patientName">Full Name</label>
+                        <input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mobileNo">Mobile Number</label>
+                        <input type="tel" id="mobileNo" name="mobileNo" placeholder="Enter your mobile number" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="120" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="male" name="gender" value="male" required>
+                                <label for="male">Male</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Female</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="other" name="gender" value="other">
+                                <label for="other">Other</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" rows="3" placeholder="Enter your complete address"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="emergencyContact">Emergency Contact</label>
+                        <input type="tel" id="emergencyContact" name="emergencyContact" placeholder="Emergency contact number">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="medicalHistory">Medical History</label>
+                        <textarea id="medicalHistory" name="medicalHistory" rows="3" placeholder="Any existing medical conditions"></textarea>
+                    </div>
+                    
+                    <button type="submit">Register for Health Monitoring</button>
+                </form>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 IoT Health Monitoring System. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
